@@ -1,7 +1,7 @@
 import unittest
 
+from leafnode import LeafNode
 from parentnode import ParentNode
-from src.leafnode import LeafNode
 
 
 class TestParentNode(unittest.TestCase):
